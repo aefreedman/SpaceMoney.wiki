@@ -21,3 +21,9 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 * Sid Meier's Pirates!
 * Agricola
 * Porto Rico
+* Game Dev Tycoon
+* Cookie Clicker
+* OTTD
+* Punch Club
+* Microsoft Excel
+* Fantasy Football
