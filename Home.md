@@ -4,15 +4,6 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 
 ## Research
 
-### Keywords
-* Manager
-* Tycoon
-* Space
-* Trading
-* Strategy
-* 4X
-* Resources
-
 ### References (and anti-references)
 * Football Manager
 * Motorsport Manager
