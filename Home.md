@@ -8,6 +8,8 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 * Football Manager
 * Motorsport Manager
 * Railroad Tycoon
+* RollerCoaster Tycoon
+* ______ Tycoon
 * Elite Dangerous
 * Dope Wars
 * [Gazillionaire](http://www.gazillionaire.com/gazillionaire.php)
