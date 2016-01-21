@@ -28,5 +28,9 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 * Cookie Clicker
 * OTTD
 * Punch Club
+* Big Pharma
 * Microsoft Excel
 * Fantasy Football
+* Minecraft & derivatives
+* Infinifactory
+* Dominion and other deck building games
