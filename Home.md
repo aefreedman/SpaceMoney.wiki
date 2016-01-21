@@ -11,3 +11,5 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 * Trading
 * Strategy
 * 4X
+
+### References
