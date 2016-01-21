@@ -7,6 +7,7 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 ### References (and anti-references)
 * Football Manager
 * Motorsport Manager
+* _______ Manager
 * Railroad Tycoon
 * RollerCoaster Tycoon
 * ______ Tycoon
