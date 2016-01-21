@@ -34,3 +34,4 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 * Minecraft & derivatives
 * Infinifactory
 * Dominion and other deck building games
+* Kerbal Space Program
