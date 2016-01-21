@@ -19,3 +19,5 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 * [Uncharted Waters](http://www.abandonia.com/en/games/513/Uncharted+Waters.html)
 * [Capitalism](https://en.wikipedia.org/wiki/Capitalism_(video_game))
 * Sid Meier's Pirates!
+* Agricola
+* Porto Rico
