@@ -4,10 +4,10 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 
 ## Research
 
-*Keywords*
-Manager
-Tycoon
-Space
-Trading
-Strategy
-4X
+### Keywords
+* Manager
+* Tycoon
+* Space
+* Trading
+* Strategy
+* 4X
