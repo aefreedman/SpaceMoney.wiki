@@ -22,4 +22,9 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 * [Gazillionaire](http://www.gazillionaire.com/gazillionaire.php)
 * Sins of a Solar Empire
 * EVE Online
-* 
+* Gazillionaire
+* Football Manager
+* [Ports of Call](http://www.abandonia.com/en/games/108/Ports+of+Call.html)
+* [Ocean Trader](http://www.abandonia.com/en/games/553/Ocean+Trader.html)
+* [MULE](https://en.wikipedia.org/wiki/M.U.L.E.)
+* [Uncharted Waters](http://www.abandonia.com/en/games/513/Uncharted+Waters.html)
