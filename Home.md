@@ -11,5 +11,15 @@ We want to make a tycoon-style game set in space. This game will focus on the ab
 * Trading
 * Strategy
 * 4X
+* Resources
 
-### References
+### References (and anti-references)
+* Football Manager
+* Motorsport Manager
+* Railroad Tycoon
+* Elite Dangerous
+* Dope Wars
+* [Gazillionaire](http://www.gazillionaire.com/gazillionaire.php)
+* Sins of a Solar Empire
+* EVE Online
+* 
