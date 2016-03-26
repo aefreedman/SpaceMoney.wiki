@@ -22,6 +22,15 @@ You're the owner of a small ship. It starts empty at a generic, fully supplied, 
 Stretch goals:
 * Additional complexity -- additional target locations
 
+## General direction
+Right now I think that focusing on the crew is the most interesting direction. In general the idea is to require you (the player) to interact with the crew of a ship in order to play the game. The crew are decision-making AI with their own desires. Eventually, the crew might have certain aptitudes, ineptitudes, fears, and idiosyncrasies that require the player to dig a little if they want to micromanage effectively.
+
+At a high level, the point is to require the player to form good teams and keep them working well, like you might do at a start-up. From a narrative standpoint, you're not actually _on_ the ship, so you can't very well operate it yourself.
+
+At the same time, you're running a company, so you have a board and stockholders to answer to and a profit margin to maintain (assuming space game uses kapitalism). Maybe you want to follow a vertical strategy, using a crew to gather mining resources for a refinery you acquired on a nearby planet to fund the fuel station you also own on the nearby moon. Or perhaps you want to run a commuter network, or a research company.
+
+At the same time, using crew as the central "engine" allows the game to almost play itself. That is to say, your role as a player is to give guidance to a collective AI. AI competitors will basically just be the same thing but with some general guidelines pre-programmed. This also allows the player to change companies without much issue.
+
 ## Backend
 Three basic game objects to start: Ship, Crew, Location
 
