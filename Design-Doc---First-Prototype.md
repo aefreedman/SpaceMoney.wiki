@@ -22,5 +22,39 @@ You're the owner of a small ship. It starts empty at a generic, fully supplied, 
 Stretch goals:
 * Additional complexity -- additional target locations
 
+## Backend
+Three basic game objects to start: Ship, Crew, Location
+
+Ship:
+* Properties:
+ * Name
+ * Speed
+ * Crew slots
+ * Resource containers
+  * Food, water, o2
+* Methods to check resource use
+
+Crew:
+* Properties
+ * Name
+ * Role
+ * Health
+  * Hunger, thirst, air
+ * Morale
+ * Age
+* Decision-making methods
+
+Gameplay variables:
+* Time
+
+Location:
+* Type, e.g. planet, station, moon, asteroid belt
+* Location (probably an XYZ vector)
+* For stations (the only type we're using right now)
+ * Market
+  * Buy/Sell resources
+
 ## UI Mockup
 mockup [here](https://docs.google.com/document/d/10EAoXIkEzpGxd2UoScgTGet4tfOCqjmaDFHrF7-_pec/edit?usp=sharing)
+
+Prototype interface goal: make something straightforward and slack-like. Sidebar is essentially a mix of an IDE's project navigator and Slack's sidebar.
